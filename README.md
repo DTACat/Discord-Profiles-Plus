@@ -1,4 +1,4 @@
-# Profiles Plus is currently broken, we are working on an update to fix this
+# This is old and probably won't ever get updated
 
 ![TitleBanner](https://raw.githubusercontent.com/DTACat/Discord-Profiles-Plus/main/Assets/Logo-2024-05-26T131255.883.png)
 
